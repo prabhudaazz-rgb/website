@@ -1,0 +1,5 @@
+{
+  "name": "PharmaTrack Pro",
+  "description": "Real-time hospital ward supply and medication tracking system for central pharmacies.",
+  "requestFramePermissions": []
+}
